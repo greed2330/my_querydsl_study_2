@@ -1,0 +1,22 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<p>ID : <span th:text="${board.id}">999</span></p>
+<p>이름 : <span th:text="${board.writer}">writer</span></p>
+<p>Title : <span th:text="${board.title}">title</span></p>
+<p>Content : <span th:text="${board.content}">content</span></p>
+<button type="button"
+        th:onclick="'window.location=\'/board/modify/' + ${board.id} + '\';'">
+    수정
+</button>
+<button type="button" onclick="window.location='/board/list';">목록</button>
+<button type="button" onclick="window.location='/board/write';">게시물작성</button>
+</body>
+</html>
