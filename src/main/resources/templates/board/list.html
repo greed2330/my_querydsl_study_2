@@ -39,6 +39,7 @@
     </tbody>
 </table>
 <div th:replace="~{fragments/pagination :: pagination (${boards})}"></div>
+<button type="button" onclick="window.location='/board/write';">글쓰기</button>
 <div th:replace="fragments/bootstrap :: bootstrap-scripts"></div>
 </body>
 </html>
