@@ -8,7 +8,7 @@
     <title>Document</title>
 </head>
 <body>
-<form name="frm" id="frm" action="/API/member/write" method="post">
+<form name="frm" id="frm" action="/API/board/write" method="post">
     <table>
         <tr>
             <td>이름</td>
@@ -25,7 +25,7 @@
     </table>
     <input type="submit" value="전송"/>
 </form>
-<button type="button" onclick="window.location='/member/list';">목록</button>
+<button type="button" onclick="window.location='/board/list';">목록</button>
 <script>
     document.getElementById("frm").addEventListener("submit", function(e) {
         e.preventDefault(); // 폼 기본 제출 막기

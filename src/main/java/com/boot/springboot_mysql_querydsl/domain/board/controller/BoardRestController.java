@@ -27,7 +27,7 @@ public class BoardRestController {
     }
 
     @PostMapping("/board/modify")
-    public ResponseEntity<Board> memberModify(@RequestBody BoardModifyFormDTO dto) {
+    public ResponseEntity<Board> boardModify(@RequestBody BoardModifyFormDTO dto) {
 
         Board board = boardService.boardModify(dto);
 
