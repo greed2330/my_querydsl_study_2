@@ -8,15 +8,15 @@
     <title>Document</title>
 </head>
 <body>
-<p>ID : <span th:text="${board.id}">999</span></p>
-<p>이름 : <span th:text="${board.writer}">writer</span></p>
-<p>Title : <span th:text="${board.title}">title</span></p>
-<p>Content : <span th:text="${board.content}">content</span></p>
+<p>ID : <span th:text="${member.id}">999</span></p>
+<p>이름 : <span th:text="${member.name}">name</span></p>
+<p>Title : <span th:text="${member.username}">username</span></p>
+<p>Content : <span th:text="${member.email}">email</span></p>
 <button type="button"
-        th:onclick="'window.location=\'/board/modify/' + ${board.id} + '\';'">
+        th:onclick="'window.location=\'/member/modify/' + ${member.id} + '\';'">
     수정
 </button>
-<button type="button" onclick="window.location='/board/list';">목록</button>
-<button type="button" onclick="window.location='/board/write';">게시물작성</button>
+<button type="button" onclick="window.location='/member/list';">목록</button>
+<button type="button" onclick="window.location='/member/write';">게시물작성</button>
 </body>
 </html>

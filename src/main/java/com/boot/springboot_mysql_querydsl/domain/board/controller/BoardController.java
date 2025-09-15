@@ -1,5 +1,6 @@
 package com.boot.springboot_mysql_querydsl.domain.board.controller;
 
+import com.boot.springboot_mysql_querydsl.domain.board.dto.BoardListDTO;
 import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
 import com.boot.springboot_mysql_querydsl.domain.board.service.BoardService;
 import lombok.RequiredArgsConstructor;
@@ -34,7 +35,7 @@ public class BoardController {
 
         PageRequest request = PageRequest.of(pageable.getPageNumber()-1, pageable.getPageSize(), Sort.by("id").descending());
 
-        Page<Board> boards = boardService.boardList(writer, request);
+        Page<BoardListDTO> boards = boardService.boardList(writer, request);
         model.addAttribute("boards", boards);
         return "board/list";
     }

@@ -26,7 +26,7 @@
         <th scope="col">ID</th>
         <th scope="col">제목</th>
         <th scope="col">내용</th>
-        <th scope="col">이름</th>
+        <th scope="col">작성자</th>
     </tr>
     </thead>
     <tbody>
@@ -34,7 +34,7 @@
         <td scope="row" th:text="${board.id}">ID</td>
         <td><a th:href="@{/board/detail/{id}(id=${board.id})}" th:text="${board.title}">제목</a></td>
         <td th:text="${board.content}">내용</td>
-        <td th:text="${board.writer}">작성자</td>
+        <td th:text="${board.name}">작성자</td>
     </tr>
     </tbody>
 </table>

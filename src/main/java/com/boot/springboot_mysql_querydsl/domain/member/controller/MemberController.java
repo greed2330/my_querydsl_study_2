@@ -1,5 +1,6 @@
 package com.boot.springboot_mysql_querydsl.domain.member.controller;
 
+import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;
 import com.boot.springboot_mysql_querydsl.domain.member.service.MemberService;
 import lombok.RequiredArgsConstructor;
@@ -11,6 +12,7 @@ import org.springframework.data.web.PageableDefault;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestParam;
 
 @Controller
@@ -37,6 +39,22 @@ public class MemberController {
         Page<Member> members = memberService.memberList(username, request);
         model.addAttribute("members", members);
         return "member/list";
+    }
+
+
+    @GetMapping("/member/detail/{id}")
+    public String memberDetail(@PathVariable Long id, Model model) {
+        Member member = memberService.memberId(id);
+        model.addAttribute("member", member);
+        return "member/detail";
+    }
+
+
+    @GetMapping("/member/modify/{id}")
+    public String memberModify(@PathVariable Long id, Model model) {
+        Member member = memberService.memberId(id);
+        model.addAttribute("member", member);
+        return "member/modify";
     }
 
 

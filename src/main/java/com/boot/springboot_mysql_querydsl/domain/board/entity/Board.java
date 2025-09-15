@@ -1,9 +1,7 @@
 package com.boot.springboot_mysql_querydsl.domain.board.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -19,4 +17,7 @@ public class Board {
     private String title;
     private String content;
     private String writer;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "member_id") // DB 컬럼 이름
+    private Member member;
 }

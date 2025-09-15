@@ -1,6 +1,8 @@
 package com.boot.springboot_mysql_querydsl.domain.member.controller;
 
 import com.boot.springboot_mysql_querydsl.domain.board.dto.BoardModifyFormDTO;
+import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
+import com.boot.springboot_mysql_querydsl.domain.member.dto.MemberModifyFormDTO;
 import com.boot.springboot_mysql_querydsl.domain.member.dto.MemberWriteFormDTO;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;
 import com.boot.springboot_mysql_querydsl.domain.member.service.MemberService;
@@ -23,5 +25,15 @@ public class MemberRestController {
         Member member  = memberService.memberWrite(dto);
         return ResponseEntity.ok().body(member);
     }
+
+
+    @PostMapping("/member/modify")
+    public ResponseEntity<Member> memberModify(@RequestBody MemberModifyFormDTO dto) {
+
+        Member member = memberService.memberModify(dto);
+
+        return  ResponseEntity.ok().body(member);
+    }
+
 
 }
