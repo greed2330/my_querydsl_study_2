@@ -1,8 +1,6 @@
 package com.boot.springboot_mysql_querydsl.domain.member.controller;
 
-import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;
-import com.boot.springboot_mysql_querydsl.domain.member.repository.MemberRepository;
 import com.boot.springboot_mysql_querydsl.domain.member.service.MemberService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
@@ -29,7 +27,7 @@ public class MemberController {
 
 
     @GetMapping("/member/list")
-    public String boardList(@RequestParam(value = "username", required = false) String username,
+    public String memberList(@RequestParam(value = "username", required = false) String username,
                             @PageableDefault(page = 1, size = 10, sort = "id", direction = Sort.Direction.DESC)
                             Pageable pageable,
                             Model model) {
