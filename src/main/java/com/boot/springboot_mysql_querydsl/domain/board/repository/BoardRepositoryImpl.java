@@ -36,10 +36,10 @@ public class BoardRepositoryImpl implements BoardRepositoryCustom {
                 .from(board)
                 .join(board.member, member)
                 .where(
-                        eqWriter(writer, board),   // 👈 별도 메서드로 분리된 조건
+                        eqWriter(writer, board),
                         board.member.id.eq(member.id)
                 )
-                .orderBy(board.id.desc())     // 최신순 정렬
+                .orderBy(board.id.desc())
                 .offset(pageable.getOffset())
                 .limit(pageable.getPageSize())
                 .fetch();
@@ -48,7 +48,7 @@ public class BoardRepositoryImpl implements BoardRepositoryCustom {
         long total = jpaQueryFactory
                 .select(board.count())
                 .from(board)
-                .where(eqWriter(writer, board))  // 👈 재사용 가능
+                .where(eqWriter(writer, board))
                 .fetchOne();
 
         return new PageImpl<>(content, pageable, total);
@@ -60,7 +60,7 @@ public class BoardRepositoryImpl implements BoardRepositoryCustom {
      */
     private BooleanExpression eqWriter(String writer, QBoard board) {
         if (writer == null || writer.isEmpty()) {
-            return null; // where 절에서 무시됨
+            return null;
         }
         return board.writer.contains(writer);
     }
