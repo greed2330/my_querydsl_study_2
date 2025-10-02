@@ -1,6 +1,5 @@
 package com.boot.springboot_mysql_querydsl.domain.member.controller;
 
-import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;
 import com.boot.springboot_mysql_querydsl.domain.member.service.MemberService;
 import lombok.RequiredArgsConstructor;

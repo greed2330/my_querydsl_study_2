@@ -1,6 +1,5 @@
 package com.boot.springboot_mysql_querydsl.domain.member.service;
 
-import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
 import com.boot.springboot_mysql_querydsl.domain.member.dto.MemberModifyFormDTO;
 import com.boot.springboot_mysql_querydsl.domain.member.dto.MemberWriteFormDTO;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;
@@ -8,7 +7,6 @@ import com.boot.springboot_mysql_querydsl.domain.member.repository.MemberReposit
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
-import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 

@@ -5,8 +5,6 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
-import static org.junit.jupiter.api.Assertions.*;
-
 @SpringBootTest
 class BoardRepositoryTest {
     @Autowired
@@ -19,7 +17,8 @@ class BoardRepositoryTest {
                     null,
                     "제목 " + i,
                     "내용 " + i,
-                    "작성자" + i
+                    "작성자" + i,
+                    null
             );
             boardRepository.save(board);
         }

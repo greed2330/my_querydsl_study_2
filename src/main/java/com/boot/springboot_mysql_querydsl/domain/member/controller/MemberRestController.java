@@ -1,7 +1,5 @@
 package com.boot.springboot_mysql_querydsl.domain.member.controller;
 
-import com.boot.springboot_mysql_querydsl.domain.board.dto.BoardModifyFormDTO;
-import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
 import com.boot.springboot_mysql_querydsl.domain.member.dto.MemberModifyFormDTO;
 import com.boot.springboot_mysql_querydsl.domain.member.dto.MemberWriteFormDTO;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;

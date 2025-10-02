@@ -1,7 +1,5 @@
 package com.boot.springboot_mysql_querydsl.domain.member.repository;
 
-import com.boot.springboot_mysql_querydsl.domain.board.entity.Board;
-import com.boot.springboot_mysql_querydsl.domain.board.entity.QBoard;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.Member;
 import com.boot.springboot_mysql_querydsl.domain.member.entity.QMember;
 import com.querydsl.core.BooleanBuilder;
@@ -9,7 +7,6 @@ import com.querydsl.jpa.impl.JPAQueryFactory;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageImpl;
-import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Repository;
 
